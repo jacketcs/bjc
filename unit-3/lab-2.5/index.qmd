@@ -112,12 +112,7 @@ One feature can count as two types if it really does both. A Combo feature can a
 
 ::: forYouToDo
 
-Submit your Snap*!* project and answer these reflection questions on Google Classroom:
-
-(@) Choose one of your `map` features. Say in plain words what goes in, what comes out, and why the output list is the same length as the input list.
-(@) Explain why you used selectors instead of `item ( ) of`. What would you have to change if you added a new field to your item?
-(@) Describe one bug you hit and how you found and fixed it.
-
+Submit your Snap*!* project and be sure to fill out the reflection doc on your Classroom assignment.
 :::
 
 <details><summary>Checklist</summary>
