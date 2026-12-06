@@ -590,7 +590,6 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#step-1-pick-a-topic-and-design-your-item" id="toc-step-1-pick-a-topic-and-design-your-item" class="nav-link active" data-scroll-target="#step-1-pick-a-topic-and-design-your-item">Step 1: Pick a topic and design your item</a></li>
   <li><a href="#step-2-design-your-features" id="toc-step-2-design-your-features" class="nav-link" data-scroll-target="#step-2-design-your-features">Step 2: Design your features</a></li>
   <li><a href="#schedule" id="toc-schedule" class="nav-link" data-scroll-target="#schedule">Schedule</a></li>
-  <li><a href="#planning-sheet-due-day-1" id="toc-planning-sheet-due-day-1" class="nav-link" data-scroll-target="#planning-sheet-due-day-1">Planning sheet (due Day 1)</a></li>
   <li><a href="#turning-it-in" id="toc-turning-it-in" class="nav-link" data-scroll-target="#turning-it-in">Turning it in</a></li>
   </ul>
 </nav>
@@ -723,8 +722,8 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><strong>Find</strong> <img src="../../img/blocks/keep.png" class="img-fluid"></td>
-<td>Report only the items that match something <strong>the user types or chooses</strong>. The condition must be a predicate block you wrote that takes a parameter.</td>
-<td>“Show songs in genre ___”, using <code>song ( ) is in genre (g)?</code></td>
+<td>Use <code>keep</code> with a condition that depends on something <strong>the user types or chooses</strong>. It can show the matching items, or remove them by keeping everything that <em>doesn’t</em> match (like Delete Contact in Lab 2).</td>
+<td>“Show songs in genre ___”, or “Remove a song”</td>
 </tr>
 <tr class="odd">
 <td><strong>Show</strong> <img src="../../img/blocks/map.png" class="img-fluid"></td>
@@ -753,7 +752,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="endnote">
 <p><strong>Snap<em>!</em> tips</strong></p>
 <ul>
-<li>In <code>map</code> and <code>keep</code>, Snap<em>!</em> fills the <strong>empty slot</strong> in the ring with each item. A predicate like <code>song ( ) is in genre (answer)?</code> works because the song slot is empty and the genre slot is filled.</li>
+<li>In <code>map</code> and <code>keep</code>, Snap<em>!</em> fills the <strong>empty slot</strong> in the ring with each item. A condition like <code>(genre of ( )) = (answer)</code> works because the song slot is empty and the user’s answer is filled in.</li>
 <li><code>map</code> always reports a list <strong>the same length</strong> as the one you gave it. <code>keep</code> usually reports a <strong>shorter</strong> list. <code>combine</code> reports <strong>one value</strong>.</li>
 <li>Test every block by clicking it before you put it inside another block. Check what <code>combine</code> does with an empty list, too.</li>
 <li>Build each feature as its own custom block first, such as <code>total seconds of (playlist)</code>. Then connect it to a button or menu.</li>
@@ -776,7 +775,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Planning sheet approved by your teacher. Constructor and all selectors built, with 5 items in the example data block.</td>
+<td>Planning sheet (on Google Classroom) approved by your teacher. Constructor and all selectors built, with 5 items in the example data block.</td>
 </tr>
 <tr class="even">
 <td>2</td>
@@ -797,106 +796,6 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </section>
-<section id="planning-sheet-due-day-1" class="level2">
-<h2 class="anchored" data-anchor-id="planning-sheet-due-day-1">Planning sheet (due Day 1)</h2>
-<div class="forYouToDo">
-<p>Before you start coding, plan your app and get it approved by your teacher. Copy these two tables into a doc and fill them in.</p>
-<p><strong>My topic:</strong> __________ <strong>One item is a:</strong> __________</p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Field name</th>
-<th>Kind (number / text / list)</th>
-<th>Example value</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Feature name</th>
-<th>Type</th>
-<th>What the user gives it</th>
-<th>What the user gets back</th>
-<th>HOF(s) used and what goes in the ring</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
 <section id="turning-it-in" class="level2">
 <h2 class="anchored" data-anchor-id="turning-it-in">Turning it in</h2>
 <div class="forYouToDo">
@@ -916,7 +815,7 @@ Checklist
 <li><label><input type="checkbox">Example data block with 15+ items</label></li>
 <li><label><input type="checkbox">No <code>item ( ) of</code> on an item outside the constructor and selectors</label></li>
 <li><label><input type="checkbox">Add feature</label></li>
-<li><label><input type="checkbox">Find feature using my own predicate with a parameter the user chooses</label></li>
+<li><label><input type="checkbox">Find feature using <code>keep</code> with a condition based on what the user types or chooses</label></li>
 <li><label><input type="checkbox">Show feature using <code>map</code></label></li>
 <li><label><input type="checkbox">Summarize feature using <code>combine</code></label></li>
 <li><label><input type="checkbox">Change feature using <code>map</code> and my constructor</label></li>
@@ -956,7 +855,7 @@ Rubric (20 points)
 <tr class="odd">
 <td>Find (<code>keep</code>)</td>
 <td>3</td>
-<td>Own predicate block with a parameter. The user’s input decides what is kept.</td>
+<td>The user’s input decides what is kept, and the result is shown or saved back to the collection</td>
 </tr>
 <tr class="even">
 <td>Show (<code>map</code>)</td>
