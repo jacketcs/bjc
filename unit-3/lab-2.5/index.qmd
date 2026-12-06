@@ -19,6 +19,10 @@ You are not collecting survey answers this time. You are building a tool someone
 
 On the last day of this project, we will have a gallery walk where a classmate tries your app without help from you.
 
+Here is an example of what a finished project can look like:
+
+<iframe src="https://drive.google.com/file/d/19jww3GFOJr-5U0VZTr6zf03oz5fAcaa_/preview" width="640" height="480" allow="autoplay"></iframe>
+
 :::
 
 ::: takeNote
@@ -31,7 +35,7 @@ This is an **individual** project unless your teacher approves a pair. The scrip
 
 ::: forYouToDo
 
-Choose a collection you know well enough to come up with **15 or more** real items. Then design the ADT for **one item**.
+Choose a collection you know well enough to come up with **at least 10** real items. Then design the ADT for **one item**.
 
 1. Your item ADT must have **at least 4 fields**. At least one must be a number you can do math with, such as a price, a length, a rating, or a year.
 2. Build a **constructor** that takes all the fields and reports one item.
@@ -42,7 +46,7 @@ Choose a collection you know well enough to come up with **15 or more** real ite
 
     For example: `title of (song)` and `seconds of (song)`
 
-4. Build an **example data** block that uses your constructor to make a list of 15 or more items.
+4. Set up **example data**: use your constructor to make a list of at least 10 items. It can be in its own block or in your green flag script.
 5. Outside your constructor and selectors, never use `item ( ) of` on an item. If you ever change the order of your fields, only those blocks should need fixing.
 
 | Topic | One item is a... | Possible fields |
@@ -76,7 +80,7 @@ Your app needs **at least 6 features**, and it must include **at least one of ea
 | **Find** ![](/img/blocks/keep.png) | Use `keep` with a condition that depends on something **the user types or chooses**. It can show the matching items, or remove them by keeping everything that *doesn't* match (like Delete Contact in Lab 2). | "Show songs in genre \_\_\_", or "Remove a song" |
 | **Show** ![](/img/blocks/map.png) | Turn every item into something readable and show the user the result. | "List my songs" maps each song to `Title – Artist (3:45)` |
 | **Summarize** ![](/img/blocks/combine.png) | Turn the whole collection into one answer. Most of these need a `map` first. | "Total playlist length": map to seconds, then combine with `+` |
-| **Change** ![](/img/blocks/map.png) | Report a new collection where every item has been changed, by using your constructor inside `map`. | "Speed up the playlist": every song's length × 0.9 |
+| **Change** | Let the user pick an item and give it new information. Build the updated item with your constructor and put it back in the collection in place of the old one. | "Edit a song" |
 | **Combo** | Use at least two higher order functions nested inside each other. | "Total minutes of songs by artist \_\_\_": `combine( map( keep( ) ) )` |
 
 One feature can count as two types if it really does both. A Combo feature can also be your Summarize feature, for example.
@@ -98,8 +102,8 @@ One feature can count as two types if it really does both. A Combo feature can a
 
 | Day | Goal by the end of class |
 |---|---|
-| 1 | Planning sheet (on Google Classroom) approved by your teacher. Constructor and all selectors built, with 5 items in the example data block. |
-| 2 | Example data reaches 15+ items. **Add** and **Find** features work. |
+| 1 | Planning sheet (on Google Classroom) approved by your teacher. Constructor and all selectors built, with 5 example items. |
+| 2 | Example data reaches at least 10 items. **Add** and **Find** features work. |
 | 3 | **Show** and **Summarize** features work. |
 | 4 | **Change** and **Combo** features work. Test every feature, including with an empty or unusual input. |
 | 5 | Finish and polish, then write your reflection. Gallery walk. |
@@ -119,30 +123,31 @@ Submit your Snap*!* project and answer these reflection questions on Google Clas
 <details><summary>Checklist</summary>
 
 - [ ] Constructor and a selector for every field (4+ fields)
-- [ ] Example data block with 15+ items
+- [ ] Example data with at least 10 items
 - [ ] No `item ( ) of` on an item outside the constructor and selectors
 - [ ] Add feature
 - [ ] Find feature using `keep` with a condition based on what the user types or chooses
 - [ ] Show feature using `map`
 - [ ] Summarize feature using `combine`
-- [ ] Change feature using `map` and my constructor
+- [ ] Change feature that uses my constructor to update an item
 - [ ] Combo feature with nested higher order functions
 - [ ] At least 6 features total
 - [ ] Reflection answered
 
 </details>
 
-<details><summary>Rubric (20 points)</summary>
+<details><summary>Rubric (25 points)</summary>
 
 | Criterion | Points | Full credit looks like |
 |---|---|---|
-| Item ADT | 4 | Constructor plus all selectors, 4+ fields, 15+ example items, and selectors used everywhere else |
+| Item ADT | 4 | Constructor plus all selectors, 4+ fields, at least 10 example items, and selectors used everywhere else |
 | Add | 1 | The user's input becomes a new item built with the constructor and added to the collection |
 | Find (`keep`) | 3 | The user's input decides what is kept, and the result is shown or saved back to the collection |
 | Show (`map`) | 3 | Every item becomes readable output that a user can understand |
 | Summarize (`combine`) | 3 | Correct single answer from the whole collection, and it doesn't crash on an empty list |
-| Change (`map` + constructor) | 3 | Reports a new collection of items, each built with the constructor |
+| Change (constructor) | 3 | The user picks an item, and it is replaced with an updated item built with the constructor |
 | Combo (nested) | 2 | Two or more HOFs nested, and the answer is correct |
 | Reflection | 1 | All three questions answered specifically, using your own code |
+| On task | 5 | Working on the project during class all week |
 
 </details>
