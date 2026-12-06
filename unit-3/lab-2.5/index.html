@@ -628,6 +628,9 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <p>You are not collecting survey answers this time. You are building a tool someone would use: they pick a feature, give it any input it needs, and your app answers.</p>
 <p>On the last day of this project, we will have a gallery walk where a classmate tries your app without help from you.</p>
+<p>Here is an example of what a finished project can look like:</p>
+<iframe src="https://drive.google.com/file/d/19jww3GFOJr-5U0VZTr6zf03oz5fAcaa_/preview" width="640" height="480" allow="autoplay">
+</iframe>
 </div>
 <div class="takeNote">
 <p>This is an <strong>individual</strong> project unless your teacher approves a pair. The scripts that you submit <em>must</em> be your own work. You may ask other people for help, but you may not copy their code.</p>
@@ -635,14 +638,14 @@ ul.task-list li input[type="checkbox"] {
 <section id="step-1-pick-a-topic-and-design-your-item" class="level2">
 <h2 class="anchored" data-anchor-id="step-1-pick-a-topic-and-design-your-item">Step 1: Pick a topic and design your item</h2>
 <div class="forYouToDo">
-<p>Choose a collection you know well enough to come up with <strong>15 or more</strong> real items. Then design the ADT for <strong>one item</strong>.</p>
+<p>Choose a collection you know well enough to come up with <strong>at least 10</strong> real items. Then design the ADT for <strong>one item</strong>.</p>
 <ol type="1">
 <li><p>Your item ADT must have <strong>at least 4 fields</strong>. At least one must be a number you can do math with, such as a price, a length, a rating, or a year.</p></li>
 <li><p>Build a <strong>constructor</strong> that takes all the fields and reports one item.</p>
 <p>For example: <code>song (title) (artist) (genre) (seconds) (year)</code></p></li>
 <li><p>Build a <strong>selector for every field</strong>.</p>
 <p>For example: <code>title of (song)</code> and <code>seconds of (song)</code></p></li>
-<li><p>Build an <strong>example data</strong> block that uses your constructor to make a list of 15 or more items.</p></li>
+<li><p>Set up <strong>example data</strong>: use your constructor to make a list of at least 10 items. It can be in its own block or in your green flag script.</p></li>
 <li><p>Outside your constructor and selectors, never use <code>item ( ) of</code> on an item. If you ever change the order of your fields, only those blocks should need fixing.</p></li>
 </ol>
 <table class="caption-top table">
@@ -736,9 +739,9 @@ ul.task-list li input[type="checkbox"] {
 <td>“Total playlist length”: map to seconds, then combine with <code>+</code></td>
 </tr>
 <tr class="odd">
-<td><strong>Change</strong> <img src="../../img/blocks/map.png" class="img-fluid"></td>
-<td>Report a new collection where every item has been changed, by using your constructor inside <code>map</code>.</td>
-<td>“Speed up the playlist”: every song’s length × 0.9</td>
+<td><strong>Change</strong></td>
+<td>Let the user pick an item and give it new information. Build the updated item with your constructor and put it back in the collection in place of the old one.</td>
+<td>“Edit a song”</td>
 </tr>
 <tr class="even">
 <td><strong>Combo</strong></td>
@@ -775,11 +778,11 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Planning sheet (on Google Classroom) approved by your teacher. Constructor and all selectors built, with 5 items in the example data block.</td>
+<td>Planning sheet (on Google Classroom) approved by your teacher. Constructor and all selectors built, with 5 example items.</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td>Example data reaches 15+ items. <strong>Add</strong> and <strong>Find</strong> features work.</td>
+<td>Example data reaches at least 10 items. <strong>Add</strong> and <strong>Find</strong> features work.</td>
 </tr>
 <tr class="odd">
 <td>3</td>
@@ -812,13 +815,13 @@ Checklist
 </summary>
 <ul class="task-list">
 <li><label><input type="checkbox">Constructor and a selector for every field (4+ fields)</label></li>
-<li><label><input type="checkbox">Example data block with 15+ items</label></li>
+<li><label><input type="checkbox">Example data with at least 10 items</label></li>
 <li><label><input type="checkbox">No <code>item ( ) of</code> on an item outside the constructor and selectors</label></li>
 <li><label><input type="checkbox">Add feature</label></li>
 <li><label><input type="checkbox">Find feature using <code>keep</code> with a condition based on what the user types or chooses</label></li>
 <li><label><input type="checkbox">Show feature using <code>map</code></label></li>
 <li><label><input type="checkbox">Summarize feature using <code>combine</code></label></li>
-<li><label><input type="checkbox">Change feature using <code>map</code> and my constructor</label></li>
+<li><label><input type="checkbox">Change feature that uses my constructor to update an item</label></li>
 <li><label><input type="checkbox">Combo feature with nested higher order functions</label></li>
 <li><label><input type="checkbox">At least 6 features total</label></li>
 <li><label><input type="checkbox">Reflection answered</label></li>
@@ -826,7 +829,7 @@ Checklist
 </details>
 <details>
 <summary>
-Rubric (20 points)
+Rubric (25 points)
 </summary>
 <table class="caption-top table">
 <colgroup>
@@ -845,7 +848,7 @@ Rubric (20 points)
 <tr class="odd">
 <td>Item ADT</td>
 <td>4</td>
-<td>Constructor plus all selectors, 4+ fields, 15+ example items, and selectors used everywhere else</td>
+<td>Constructor plus all selectors, 4+ fields, at least 10 example items, and selectors used everywhere else</td>
 </tr>
 <tr class="even">
 <td>Add</td>
@@ -868,9 +871,9 @@ Rubric (20 points)
 <td>Correct single answer from the whole collection, and it doesn’t crash on an empty list</td>
 </tr>
 <tr class="even">
-<td>Change (<code>map</code> + constructor)</td>
+<td>Change (constructor)</td>
 <td>3</td>
-<td>Reports a new collection of items, each built with the constructor</td>
+<td>The user picks an item, and it is replaced with an updated item built with the constructor</td>
 </tr>
 <tr class="odd">
 <td>Combo (nested)</td>
@@ -881,6 +884,11 @@ Rubric (20 points)
 <td>Reflection</td>
 <td>1</td>
 <td>All three questions answered specifically, using your own code</td>
+</tr>
+<tr class="odd">
+<td>On task</td>
+<td>5</td>
+<td>Working on the project during class all week</td>
 </tr>
 </tbody>
 </table>
